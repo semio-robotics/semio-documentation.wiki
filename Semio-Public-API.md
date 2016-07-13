@@ -6,7 +6,7 @@ This document details the public Semio HTTP API endpoints available to applicati
 
 ### `POST /v1/login`
 
-This route uses HTTP Basic authentication over HTTPS to establish a session. This session is returned as a cookie to your application. The session cookie should be sent with all future requests.
+This route uses HTTP Basic authentication over HTTPS to establish a session. This session is returned as a cookie to your application. The session cookie should be sent with all future requests. The `Authorization` header is no longer required once a session has been established.
 
 **HTTP Basic Authentication:**
 
