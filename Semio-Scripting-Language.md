@@ -31,6 +31,22 @@ numApples = 6;
 debug.log("I have " + numApples + " apples");
 ```
 
+## Builtin Objects And Functions
+
+### `debug`
+
+* `log(message)`
+
+### `interaction`
+
+* `generate(utterance)` - Generate an utterance to be queued for play. Returns a handle (see `wait`).
+* `wait(handle)` - Blocks script execution until the specified handle has completed.
+
+### `ollobot`
+
+* `leftMotor(velocity)` - Move the left motor at a velocity between -1.0 and 1.0
+* `rightMotor(velocity)` - 
+
 ## Interaction
 
 
