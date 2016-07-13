@@ -61,8 +61,8 @@ Get all dialog graphs associated with a given user.
 [
   {
     "id": string,
-    "createdOn": string,
-    "lastModified": string,
+    "createdOn": Date,
+    "lastModified": Date,
     "owner": string,
     "name": string
   }
