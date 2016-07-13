@@ -26,7 +26,7 @@ hello_world = 2;
 Semio script supports standard arithmetic and logical operators. It also supports implicit casting between certain types of operands.
 
 For example,
-```
+```C
 numApples = 6;
 debug.log("I have " + numApples + " apples");
 ```
@@ -41,7 +41,7 @@ Any Java class may be bound to the scripting language. Currently, however, these
 
 To bind a class, call `ScriptInterpreter.addBinding(Object classInstance, String variableName);`
 
-# Full Example
+## Binding Example
 
 ```Java
 public class MyMath {
