@@ -1,5 +1,3 @@
-# Semio Public API
-
 This document details the public Semio HTTP API endpoints available to application developers. All message bodies are JSON.
 
 ## Account Management
