@@ -112,7 +112,23 @@ Where next is the next graph node handle.
 
 ### `GET /v1/interaction/{id}`
 
+**Response Code:**
 
+* Success: 200
+* Invalid ID: 404
+* Authorization Error: 401
+* Internal Error: 400
+
+**Response Body:**
+
+```
+{
+  "owner": string,
+  "createdOn": Date,
+  "graph_id": string,
+  "current": number
+}
+```
 
 ### `DELETE /v1/interaction/{id}`
 
