@@ -35,7 +35,7 @@ debug.log("I have " + numApples + " apples");
 
 ### `debug`
 
-* `log(message)`
+* `log(message)` - Print a message to the log.
 
 ### `interaction`
 
