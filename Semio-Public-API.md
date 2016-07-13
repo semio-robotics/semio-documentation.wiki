@@ -91,6 +91,29 @@ Computes and returns the next interaction state.
 
 Where input is the user's spoken or typed utterance.
 
+**Response Codes:**
+
+* Success: 200
+* Invalid ID: 404
+* Invalid Authorization: 401
+* Internal Error: 400
+
+**Response Body:**
+
+```
+{
+  "utterance": string,
+  "script": string,
+  "next": number
+}
+```
+
+Where next is the next graph node handle.
+
+### `GET /v1/interaction/{id}`
+
+
+
 ### `DELETE /v1/interaction/{id}`
 
 Deletes an interaction ID after completion or termination. Note that sufficiently old interactions may be auto-deleted by Semio's servers.
