@@ -44,12 +44,8 @@ debug.log("I have " + numApples + " apples");
 
 ### `ollobot`
 
-* `leftMotor(velocity)` - Move the left motor at a velocity between -1.0 and 1.0
-* `rightMotor(velocity)` - 
-
-## Interaction
-
-
+* `leftMotor(velocity)` - Move the left motor at a velocity between -1.0 and 1.0.
+* `rightMotor(velocity)` - Move the right motor at a velocity between -1.0 and 1.0. 
 
 # Binding
 
