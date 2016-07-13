@@ -2,7 +2,7 @@ Semio provides an embeddable scripting language for application integration with
 
 # Description
 
-Semio script is a C-like weakly typed language similar. It does not, however, support functions or control flow (if and while). All statements **must** end with a semicolon.
+Semio script is a C-like weakly typed language similar to javascript. It does not, however, support functions or control flow (if and while). All statements **must** end with a semicolon.
 
 ## Identifiers
 
