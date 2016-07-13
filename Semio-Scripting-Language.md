@@ -59,6 +59,6 @@ player.getScriptInterpreter().addBinding(new MyMath(), "myMath");
 ```
 
 One would now be able to interface with `MyMath` via the scripting language:
-```
+```C
 debug.log("The max of 40 and 50 is " + myMath.max(40, 50));
 ```
