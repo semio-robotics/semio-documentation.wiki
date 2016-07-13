@@ -1,0 +1,59 @@
+Semio provides an embeddable scripting language for application integration with interactions.
+
+# Description
+
+Semio script is a C-like weakly typed language similar. It does not, however, support functions or control flow (if and while). All statements **must** end with a semicolon.
+
+## Identifiers
+
+All identifiers, such as variables and function bindings, may only contain lower and upper-case letters. Camel-case style is encouraged.
+
+Valid Identifiers:
+```C
+helloWorld = 5;
+test = 2;
+FOO = "bar";
+```
+
+Invalid Identifiers:
+```C
+hello23 = "test";
+hello_world = 2;
+```
+
+## Math
+
+Semio script supports standard arithmetic and logical operators. It also supports implicit casting between certain types of operands.
+
+For example,
+```
+numApples = 6;
+debug.log("I have " + numApples + " apples");
+```
+
+## Interaction
+
+
+
+# Binding
+
+Any Java class may be bound to the scripting language. Currently, however, these functions must use primitives for both their parameters and return value (`void`, `boolean`, `int`, `float`, `double`, and `String`).
+
+To bind a class, call `ScriptInterpreter.addBinding(Object classInstance, String variableName);`
+
+# Full Example
+
+```Java
+public class MyMath {
+  public int max(int a, int b) {
+    return a > b ? a : b;
+  }
+}
+
+...
+
+
+InteractionPlayer player = new InteractionPlayer(interaction, new SpeechPlayStrategy(speech));
+player.getScriptInterpreter().addBinding(new MyMath(), "myMath");
+
+```
