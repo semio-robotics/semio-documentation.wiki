@@ -11,7 +11,7 @@ This route uses HTTP Basic authentication over HTTPS to establish a session. Thi
 The authorization header should be constructed as follows:
 
 ```
-Authorization: base64(username + ':' + hex(sha256(password)))
+Authorization: Basic base64(username + ':' + hex(sha256(password)))
 ```
 
 Note: The hex function should return a hex string consisting of the following characters: "1234567890abcdef"
