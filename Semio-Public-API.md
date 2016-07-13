@@ -50,6 +50,27 @@ Tests if a session is valid and retrieves basic user information (see also: `GET
 
 Get all dialog graphs associated with a given user.
 
+**Response Code:**
+
+* Success: 200
+* Invalid Username: 404
+* Invalid Authorization: 401
+* Internal Error: 400
+
+**Response Body:**
+
+```
+[
+  {
+    "id": string,
+    "createdOn": string,
+    "lastModified": string,
+    "owner": string,
+    "name": string
+  }
+]
+```
+
 ## Interaction Engine
 
 ### `POST /v1/interaction`
