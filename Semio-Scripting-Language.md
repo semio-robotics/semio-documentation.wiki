@@ -46,7 +46,9 @@ debug.log("I have " + numApples + " apples");
 
 * `setMotorVelocity(port, velocity)` - Move the motor at port 1 or 2 at a velocity between -127 and 127.
 * `setLeftMotorVelocity(velocity)` - Move the left motor at a velocity between -127 and 127.
-* `setRightMotorVelocity(velocity)` - Move the right motor at a velocity between -127 and 127. 
+* `setRightMotorVelocity(velocity)` - Move the right motor at a velocity between -127 and 127.
+* `setBlueLed(state)` - Turns on (true) or off (false) the blue LED
+* `setGreenLed(state)` - Turns on (true) or off (false) the green LED
 * `stop()` - Stops all movement and turns off LEDs
 
 ### `time`
