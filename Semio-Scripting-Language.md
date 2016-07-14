@@ -44,8 +44,14 @@ debug.log("I have " + numApples + " apples");
 
 ### `ollobot`
 
-* `leftMotor(velocity)` - Move the left motor at a velocity between -1.0 and 1.0.
-* `rightMotor(velocity)` - Move the right motor at a velocity between -1.0 and 1.0. 
+* `setMotorVelocity(port, velocity)` - Move the motor at port 1 or 2 at a velocity between -127 and 127.
+* `setLeftMotorVelocity(velocity)` - Move the left motor at a velocity between -127 and 127.
+* `setRightMotorVelocity(velocity)` - Move the right motor at a velocity between -127 and 127. 
+* `stop()` - Stops all movement and turns off LEDs
+
+### `time`
+
+* `sleep(milliseconds)` - Block script execution for a given number of milliseconds.
 
 # Binding
 
