@@ -11,6 +11,7 @@ To start, create a Semio Studio account. Upon login, you will see two sample cha
 A basic app that integrates with Semio Studio and OLLOBOT has been provided for your use. The source code is also available for download via github.
 
 To use the demo app:
+
 1. Be sure to connect to the OLLOBOT by pressing "Select BT Device". 
 2. Enter your Semio Studio account information and press "Submit"
 3. The chatbots associated with your account will be listed below. Press one to begin interacting with it via voice.
