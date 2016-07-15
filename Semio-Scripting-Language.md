@@ -37,16 +37,12 @@ debug.log("I have " + numApples + " apples");
 
 * `log(message)` - Print a message to the log.
 
-### `interaction`
-
-* `generate(utterance)` - Generate an utterance to be queued for play. Returns a handle (see `wait`).
-* `wait(handle)` - Blocks script execution until the specified handle has completed.
-
 ### `ollobot`
 
-* `setMotorVelocity(port, velocity)` - Move the motor at port 1 or 2 at a velocity between -127 and 127.
-* `setLeftMotorVelocity(velocity)` - Move the left motor at a velocity between -127 and 127.
-* `setRightMotorVelocity(velocity)` - Move the right motor at a velocity between -127 and 127.
+* `drive(leftVelocity, rightVelocity)` - Move the robot's motors at velocities between -100 and 100.
+* `setMotorVelocity(port, velocity)` - Move the motor at port 1 or 2 at a velocity between -100 and 100.
+* `setLeftMotorVelocity(velocity)` - Move the left motor at a velocity between -100 and 100.
+* `setRightMotorVelocity(velocity)` - Move the right motor at a velocity between -100 and 100.
 * `setBlueLed(state)` - Turns on (true) or off (false) the blue LED
 * `setGreenLed(state)` - Turns on (true) or off (false) the green LED
 * `stop()` - Stops all movement and turns off LEDs
