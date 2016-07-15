@@ -2,7 +2,7 @@ Semio provides an easy-to-use online Studio for writing voice-controlled chatbot
 
 # [Semio Studio](https://semio.xyz/)
 
-To start, create a Semio Studio account. Upon login, you will
+To start, create a Semio Studio account. Upon login, you will see two sample chatbots that can be immediately edited and played via the Semio OLLOBOT Demo App (see below).
 
 # [Semio OLLOBOT Demo App](https://documentation.semio.xyz)
 
