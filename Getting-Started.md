@@ -6,7 +6,7 @@ Semio provides an easy-to-use online Studio for writing voice-controlled chatbot
 
 To start, create a Semio Studio account. Upon login, you will see two sample chatbots that can be immediately edited and subsequently played via the Semio OLLOBOT Demo App (see below).
 
-Upon loading a chatbot, you will see a list of blue and grey dialog boxes. Blue boxes represent _user input_ and grey boxes represent _chatbot actions_. All chatbot actions may have a script associated with them to move the OLLOBOT. To learn more about the scripting, see the [Semio scripting language documentation](https://github.com/semio-robotics/semio-documentation/wiki/Semio-Scripting-Language).
+Upon loading a chatbot, you will see a list of blue and grey dialog boxes. Blue boxes represent _user input_ and grey boxes represent _chatbot actions_. All chatbot actions may have a script associated with them to manipulate the OLLOBOT and invoke Java functions. To learn more about the scripting, see the [Semio scripting language documentation](https://github.com/semio-robotics/semio-documentation/wiki/Semio-Scripting-Language).
 
 # [Semio OLLOBOT Demo App](https://documentation.semio.xyz)
 
