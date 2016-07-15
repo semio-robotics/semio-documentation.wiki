@@ -1,3 +1,5 @@
+![](https://semio.xyz/semio_logo.png)
+
 Semio provides an easy-to-use online Studio for writing voice-controlled chatbots that easily integrates with the ROBOTIS OLLOBOT.
 
 # [Semio Studio](https://semio.xyz/)
