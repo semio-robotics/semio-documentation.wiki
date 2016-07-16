@@ -20,4 +20,4 @@ To use the demo app:
 
 # Help
 
-Need help? Contact us on our [AT&T shape slack channel](https://semioshape.slack.com/).
+## Need help? Contact us on our [AT&T shape slack channel](https://semioshape.slack.com/).
